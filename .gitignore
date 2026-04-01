@@ -1,0 +1,15 @@
+# Build output
+build/
+dist/
+out/
+
+# Java artifacts
+*.class
+*.log
+
+# NetBeans private metadata
+nbproject/private/
+
+# OS junk
+.DS_Store
+Thumbs.db

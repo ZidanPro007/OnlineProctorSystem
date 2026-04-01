@@ -1,0 +1,13 @@
+student4,4,Legit
+student4,4,Cheated
+student2,0,Cheated
+student2,6,Legit
+student2,0,Cheated
+student2,0,Cheated
+student2,0,Cheated
+student2,0,Cheated
+student2,0,Cheated
+student2,0,Cheated
+student2,0,Cheated
+student2,0,Cheated
+student1,0,Cheated
